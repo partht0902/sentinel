@@ -1,0 +1,10 @@
+# Build with:
+#   docker build -t sentinel-sandbox:latest -f backend/app/sandbox/Dockerfile.sandbox backend/app/sandbox/
+
+FROM python:3.11-slim
+
+RUN pip install --no-cache-dir pytest && \
+    addgroup --system sentinel && \
+    adduser --system --ingroup sentinel --no-create-home sentinel
+
+USER sentinel

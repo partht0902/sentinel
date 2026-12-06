@@ -1,0 +1,219 @@
+{
+  "results": [
+    {
+      "scenario_id": "flaky_sleep_race",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_random_threshold",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_timing_timeout",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_unordered_iteration",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_offbyone",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_wrong_return",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_exception_added",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_sign_flip",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "stale_test_renamed_field",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "stale_test_changed_default",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "stale_test_new_validation",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "stale_test_rounding_change",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "environment_missing_package",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "environment_missing_env_var",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "environment_missing_file",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "uncertain_ambiguous_refactor",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "uncertain_unrelated_context",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_gen_1",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_gen_2",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_gen_3",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_gen_4",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "flaky_gen_5",
+      "ground_truth": "FLAKY",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_gen_1",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_gen_2",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed: None"
+    },
+    {
+      "scenario_id": "regression_gen_3",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "regression_gen_4",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "regression_gen_5",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "stale_test_gen_1",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "stale_test_gen_2",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "stale_test_gen_3",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "stale_test_gen_4",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "stale_test_gen_5",
+      "ground_truth": "STALE_TEST",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "environment_gen_1",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "environment_gen_2",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "environment_gen_3",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "environment_gen_4",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "environment_gen_5",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "uncertain_gen_1",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "uncertain_gen_2",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "uncertain_gen_3",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "uncertain_gen_4",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "uncertain_gen_5",
+      "ground_truth": "UNCERTAIN",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786665600000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    }
+  ],
+  "accuracies": {},
+  "metrics": {},
+  "total_scored": 0,
+  "pipeline_error_count": 42,
+  "malformed_tool_call_count": 0
+}

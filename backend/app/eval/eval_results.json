@@ -1,0 +1,3264 @@
+{
+  "results": [
+    {
+      "scenario_id": "flaky_sleep_race",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "flaky_sleep_race",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_sleep_race",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.95,
+        "reasoning": "The test shows mixed pass/fail across multiple reruns with identical code, which by the rules is classified as FLAKY regardless of the stack trace.",
+        "evidence_cited": [
+          "Flakiness probe results: 3/5 passed, 2/5 failed",
+          "No code changes between reruns"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 11.387541000003694,
+        "prompt_tokens": 1194,
+        "completion_tokens": 169,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_sleep_race",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_random_threshold",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "flaky_random_threshold",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_random_threshold",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.99,
+        "reasoning": "The test shows mixed pass/fail results across multiple reruns with no code changes, which by the rules is classified as FLAKY.",
+        "evidence_cited": [
+          "Flakiness probe results: 2/5 passed, 3/5 failed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 6.502282899993588,
+        "prompt_tokens": 1080,
+        "completion_tokens": 161,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_random_threshold",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_timing_timeout",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "flaky_timing_timeout",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_timing_timeout",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.95,
+        "reasoning": "The rerun results show mixed pass/fail outcomes for the same test without any code changes, which per the rules is classified as FLAKY regardless of stack trace details.",
+        "evidence_cited": [
+          "Flakiness Probe Results: 4/5 failed, 1/5 passed with no code changes"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 49.031694499994046,
+        "prompt_tokens": 1262,
+        "completion_tokens": 206,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_timing_timeout",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_unordered_iteration",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "flaky_unordered_iteration",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_unordered_iteration",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.95,
+        "reasoning": "The rerun results show mixed pass/fail outcomes for the same test without any intervening code changes, satisfying the rule that such a pattern indicates a flaky test. The failure is due to nondeterministic ordering of a set, which is a known source of flakiness. No evidence points to an environment issue, regression, or stale test. Therefore the correct classification is FLAKY.",
+        "evidence_cited": [
+          "Flakiness probe results: 1/5 passed, 4/5 failed with no code changes",
+          "Test failure occurs in tests/test_collector.py::test_labels_order, which checks order of labels returned by collect_labels",
+          "collector.py returns list(labels) where labels is a set, whose iteration order is nondeterministic across processes"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 17.943081000004895,
+        "prompt_tokens": 1197,
+        "completion_tokens": 340,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_unordered_iteration",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_offbyone",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "regression_offbyone",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_offbyone",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "All reruns failed, so not flaky. The failure is in application logic: sum_first_n now sums n+1 items. The test still expects original behavior. The diff touches source file but not test file, and commit message indicates intentional change. Therefore the test is stale.",
+        "evidence_cited": [
+          "diff shows change from range(n) to range(n+1)",
+          "commit message 'Simplify loop bound in sum_first_n' indicates intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 15.68608729999687,
+        "prompt_tokens": 1203,
+        "completion_tokens": 323,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_offbyone",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "All reruns failed, so not flaky. The failure is in application logic: sum_first_n now sums n+1 items. The test still expects original behavior. The diff touches source file but not test file, and commit message indicates intentional change. Therefore the test is stale.",
+        "evidence_cited": [
+          "diff shows change from range(n) to range(n+1)",
+          "commit message 'Simplify loop bound in sum_first_n' indicates intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 15.68608729999687,
+        "prompt_tokens": 1203,
+        "completion_tokens": 323,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_wrong_return",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "regression_wrong_return",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_wrong_return",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test still expects rectangle_area to multiply width and height, but the current diff changed the implementation to add them. The test file was not modified, and the change in geometry.py appears intentional (commit message \"Tweak rectangle_area calculation\"). Therefore the test is stale, expecting old behavior that has been intentionally changed.",
+        "evidence_cited": [
+          "diff line: return width + height"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 35.378691699996125,
+        "prompt_tokens": 1147,
+        "completion_tokens": 310,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_wrong_return",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test still expects rectangle_area to multiply width and height, but the current diff changed the implementation to add them. The test file was not modified, and the change in geometry.py appears intentional (commit message \"Tweak rectangle_area calculation\"). Therefore the test is stale, expecting old behavior that has been intentionally changed.",
+        "evidence_cited": [
+          "diff line: return width + height"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 35.378691699996125,
+        "prompt_tokens": 1147,
+        "completion_tokens": 310,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_exception_added",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "regression_exception_added",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_exception_added",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts old behavior (negative numerator returns -5). The current diff added a check that raises ValueError for negative numerator, intentionally changing behavior. Since the test file was not modified, the test is now stale.",
+        "evidence_cited": [
+          "diff shows added check for negative numerator in mathutil.py",
+          "test file unchanged"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 22.86174830001255,
+        "prompt_tokens": 1220,
+        "completion_tokens": 255,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_exception_added",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts old behavior (negative numerator returns -5). The current diff added a check that raises ValueError for negative numerator, intentionally changing behavior. Since the test file was not modified, the test is now stale.",
+        "evidence_cited": [
+          "diff shows added check for negative numerator in mathutil.py",
+          "test file unchanged"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 22.86174830001255,
+        "prompt_tokens": 1220,
+        "completion_tokens": 255,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_sign_flip",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "regression_sign_flip",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_sign_flip",
+        "ground_truth": "REGRESSION",
+        "predicted": "REGRESSION",
+        "confidence": 0.9,
+        "reasoning": "The failure occurs in the source file modified in the current diff. The test file is unchanged and was passing at the base commit. The diff changes the comparison logic, which is inconsistent with the test expectation. The commit message does not indicate an intentional change to the behavior that would require updating the test. Therefore, this is a regression.",
+        "evidence_cited": [
+          "diff shows return value < threshold instead of >",
+          "test unchanged and historically passed",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 16.999694099999033,
+        "prompt_tokens": 1162,
+        "completion_tokens": 545,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_sign_flip",
+        "ground_truth": "REGRESSION",
+        "predicted": "REGRESSION",
+        "confidence": 0.9,
+        "reasoning": "The failure occurs in the source file modified in the current diff. The test file is unchanged and was passing at the base commit. The diff changes the comparison logic, which is inconsistent with the test expectation. The commit message does not indicate an intentional change to the behavior that would require updating the test. Therefore, this is a regression.",
+        "evidence_cited": [
+          "diff shows return value < threshold instead of >",
+          "test unchanged and historically passed",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 16.999694099999033,
+        "prompt_tokens": 1162,
+        "completion_tokens": 545,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_renamed_field",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "stale_test_renamed_field",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_renamed_field",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts the presence of a 'username' key, which existed in the base commit. The current diff intentionally renamed the key to 'user_name', as indicated by the comment in the diff. Since the test file was unchanged and the source change was intentional, the failure is due to a stale test.",
+        "evidence_cited": [
+          "diff line: '# Renamed 'username' -> 'user_name' to match the new API naming convention.'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 16.64295829999901,
+        "prompt_tokens": 1187,
+        "completion_tokens": 332,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_renamed_field",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts the presence of a 'username' key, which existed in the base commit. The current diff intentionally renamed the key to 'user_name', as indicated by the comment in the diff. Since the test file was unchanged and the source change was intentional, the failure is due to a stale test.",
+        "evidence_cited": [
+          "diff line: '# Renamed 'username' -> 'user_name' to match the new API naming convention.'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 16.64295829999901,
+        "prompt_tokens": 1187,
+        "completion_tokens": 332,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_changed_default",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "stale_test_changed_default",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_changed_default",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test still expects the old default USD, but the source code now defaults to EUR. The test file was unchanged and historically passed. The diff explicitly changes the default currency, indicating an intentional behavior update. Therefore the failure is due to a stale test.",
+        "evidence_cited": [
+          "diff shows default currency changed from USD to EUR",
+          "commit message 'Change default currency to EUR for EU rollout'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 35.114893199992366,
+        "prompt_tokens": 1213,
+        "completion_tokens": 264,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_changed_default",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test still expects the old default USD, but the source code now defaults to EUR. The test file was unchanged and historically passed. The diff explicitly changes the default currency, indicating an intentional behavior update. Therefore the failure is due to a stale test.",
+        "evidence_cited": [
+          "diff shows default currency changed from USD to EUR",
+          "commit message 'Change default currency to EUR for EU rollout'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 35.114893199992366,
+        "prompt_tokens": 1213,
+        "completion_tokens": 264,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_new_validation",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "stale_test_new_validation",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_new_validation",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts old behavior (clamping to 100) which was present in the base commit. The current diff intentionally changes the source code to raise a ValueError for out-of-range values, as indicated by the comment and the new raise statement. Since the test file was unchanged and the source change is intentional, the failure is due to a stale test.",
+        "evidence_cited": [
+          "audio.py diff lines 3-7 showing new policy and raising ValueError"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 27.756578000000445,
+        "prompt_tokens": 1281,
+        "completion_tokens": 359,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_new_validation",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts old behavior (clamping to 100) which was present in the base commit. The current diff intentionally changes the source code to raise a ValueError for out-of-range values, as indicated by the comment and the new raise statement. Since the test file was unchanged and the source change is intentional, the failure is due to a stale test.",
+        "evidence_cited": [
+          "audio.py diff lines 3-7 showing new policy and raising ValueError"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 27.756578000000445,
+        "prompt_tokens": 1281,
+        "completion_tokens": 359,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_rounding_change",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "stale_test_rounding_change",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_rounding_change",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test file was unchanged and historically passed. The current diff modifies the rounding precision in stats.compute_average from 2 decimal places to 1 decimal place, which is an intentional behavior change per the commit message. The test still expects the old 2-decimal result, causing failure. This matches the definition of a STALE_TEST: a test asserting old behavior that was intentionally changed in the current diff.",
+        "evidence_cited": [
+          "diff line: return round(sum(values) / len(values), 1)",
+          "diff comment: Reduce rounding precision to 1 decimal for reporting spec"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 63.35125690000132,
+        "prompt_tokens": 1218,
+        "completion_tokens": 352,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_rounding_change",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test file was unchanged and historically passed. The current diff modifies the rounding precision in stats.compute_average from 2 decimal places to 1 decimal place, which is an intentional behavior change per the commit message. The test still expects the old 2-decimal result, causing failure. This matches the definition of a STALE_TEST: a test asserting old behavior that was intentionally changed in the current diff.",
+        "evidence_cited": [
+          "diff line: return round(sum(values) / len(values), 1)",
+          "diff comment: Reduce rounding precision to 1 decimal for reporting spec"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 63.35125690000132,
+        "prompt_tokens": 1218,
+        "completion_tokens": 352,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_missing_package",
+      "ground_truth": "ENVIRONMENT",
+      "pipeline_error": "classifier: MALFORMED_TOOL_CALL: Classifier response had no choices. ChatCompletion(id=None, choices=None, created=None, model=None, object=None, moderation=None, service_tier=None, system_fingerprint=None, usage=None, error={'message': 'Upstream error from Darkbloom: inference failed after 2 attempt(s): timeout waiting for first response', 'code': 502})"
+    },
+    {
+      "scenario_id": "environment_missing_env_var",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "environment_missing_env_var",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_missing_env_var",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is due to a missing environment variable, which is outside the application's own logic. The current diff does not modify any code that would affect this environment variable lookup. Therefore, the failure is classified as an ENVIRONMENT issue.",
+        "evidence_cited": [
+          "Stack trace shows KeyError for 'SENTINEL_REQUIRED_API_URL'",
+          "Diff only changes docstring, no code related to env var"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 21.62225459999172,
+        "prompt_tokens": 1229,
+        "completion_tokens": 258,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_missing_env_var",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is due to a missing environment variable, which is outside the application's own logic. The current diff does not modify any code that would affect this environment variable lookup. Therefore, the failure is classified as an ENVIRONMENT issue.",
+        "evidence_cited": [
+          "Stack trace shows KeyError for 'SENTINEL_REQUIRED_API_URL'",
+          "Diff only changes docstring, no code related to env var"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 21.62225459999172,
+        "prompt_tokens": 1229,
+        "completion_tokens": 258,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_missing_file",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "environment_missing_file",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_missing_file",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a missing file that the application expects to exist. The current diff does not modify the code that opens the file or add any fallback logic. Therefore the failure is due to an environment issue rather than a code regression or test staleness.",
+        "evidence_cited": [
+          "Stack trace shows FileNotFoundError for /etc/sentinel/app_config.json",
+          "Diff only changes docstring in loader.py, no change to file path or handling of missing file"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 29.578479100004188,
+        "prompt_tokens": 1216,
+        "completion_tokens": 460,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_missing_file",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a missing file that the application expects to exist. The current diff does not modify the code that opens the file or add any fallback logic. Therefore the failure is due to an environment issue rather than a code regression or test staleness.",
+        "evidence_cited": [
+          "Stack trace shows FileNotFoundError for /etc/sentinel/app_config.json",
+          "Diff only changes docstring in loader.py, no change to file path or handling of missing file"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 29.578479100004188,
+        "prompt_tokens": 1216,
+        "completion_tokens": 460,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_ambiguous_refactor",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "uncertain_ambiguous_refactor",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_ambiguous_refactor",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts normalize_score(200,200)==100, but the current diff changes normalize_score to cap at 99. The test file is unchanged and historically passed. The diff explicitly changes behavior to cap scores below 100, indicating an intentional update. Therefore the test is stale.",
+        "evidence_cited": [
+          "diff shows min(pct, 99) capping at 99",
+          "docstring indicates intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 77.04996679999749,
+        "prompt_tokens": 1251,
+        "completion_tokens": 365,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_ambiguous_refactor",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts normalize_score(200,200)==100, but the current diff changes normalize_score to cap at 99. The test file is unchanged and historically passed. The diff explicitly changes behavior to cap scores below 100, indicating an intentional update. Therefore the test is stale.",
+        "evidence_cited": [
+          "diff shows min(pct, 99) capping at 99",
+          "docstring indicates intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 77.04996679999749,
+        "prompt_tokens": 1251,
+        "completion_tokens": 365,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_unrelated_context",
+      "split": "dev",
+      "rules_only": {
+        "scenario_id": "uncertain_unrelated_context",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_unrelated_context",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts total_price(100) == 108.0, which corresponds to a TAX_RATE of 0.08. The current diff changes TAX_RATE from 0.08 to 0.075, causing the calculation to yield 107.5. The test file itself was not modified, and the change in constants.py is an intentional update to the tax rate. Therefore the test is stale, asserting the old behavior. No other evidence suggests a regression or environment issue. The failure is deterministic across all reruns, so it is not flaky.",
+        "evidence_cited": [
+          "diff line: TAX_RATE = 0.075"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 21.911565000002156,
+        "prompt_tokens": 1140,
+        "completion_tokens": 408,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_unrelated_context",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test asserts total_price(100) == 108.0, which corresponds to a TAX_RATE of 0.08. The current diff changes TAX_RATE from 0.08 to 0.075, causing the calculation to yield 107.5. The test file itself was not modified, and the change in constants.py is an intentional update to the tax rate. Therefore the test is stale, asserting the old behavior. No other evidence suggests a regression or environment issue. The failure is deterministic across all reruns, so it is not flaky.",
+        "evidence_cited": [
+          "diff line: TAX_RATE = 0.075"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 21.911565000002156,
+        "prompt_tokens": 1140,
+        "completion_tokens": 408,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_gen_1",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "flaky_gen_1",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_gen_1",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.99,
+        "reasoning": "The test uses random.random() which is nondeterministic. The flakiness probe shows mixed results across 5 reruns with no code changes, satisfying the rule that mixed rerun results with no code changes classify as FLAKY regardless of stack trace.",
+        "evidence_cited": [
+          "Flakiness Probe Results: 3/5 passed, 2/5 failed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 35.77709849999519,
+        "prompt_tokens": 1352,
+        "completion_tokens": 211,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_gen_1",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_gen_2",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "flaky_gen_2",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_gen_2",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.95,
+        "reasoning": "The test uses random.random() which is nondeterministic. The rerun results show mixed pass/fail outcomes with no code changes, satisfying the rule that mixed rerun results with no code changes classify as FLAKY.",
+        "evidence_cited": [
+          "Flakiness Probe Results: 2/5 passed, 3/5 failed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 28.236781400002656,
+        "prompt_tokens": 1353,
+        "completion_tokens": 201,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_gen_2",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_gen_3",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "flaky_gen_3",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_gen_3",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.95,
+        "reasoning": "The test shows mixed pass/fail across multiple reruns without any code changes, which per the rules is classified as FLAKY regardless of stack trace details.",
+        "evidence_cited": [
+          "Flakiness Probe Results: 3/5 passed, 2/5 failed with no code changes"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 14.094495299999835,
+        "prompt_tokens": 1356,
+        "completion_tokens": 193,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_gen_3",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_gen_4",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "flaky_gen_4",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_gen_4",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.99,
+        "reasoning": "The test results show mixed pass/fail across multiple reruns without any code changes, which by the rules is classified as FLAKY regardless of stack trace details.",
+        "evidence_cited": [
+          "Flakiness Probe Results: 3/5 passed, 2/5 failed with no code changes"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 8.35566510001081,
+        "prompt_tokens": 1103,
+        "completion_tokens": 182,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_gen_4",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flaky_gen_5",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "flaky_gen_5",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flaky_gen_5",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 0.95,
+        "reasoning": "The flakiness probe shows mixed results across five isolated reruns with no code changes, which per the rules is classified as FLAKY regardless of the stack trace.",
+        "evidence_cited": [
+          "Flakiness Probe Results: 4/5 passed, 1/5 failed with no code changes"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 26.376713499994366,
+        "prompt_tokens": 1114,
+        "completion_tokens": 208,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flaky_gen_5",
+        "ground_truth": "FLAKY",
+        "predicted": "FLAKY",
+        "confidence": 1.0,
+        "reasoning": "The test failed initially but passed upon rerun without any code changes, confirming it is non-deterministic (flaky).",
+        "evidence_cited": [
+          "rerun_results contain both a pass and a fail"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": null,
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_gen_1",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "regression_gen_1",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_gen_1",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.7,
+        "reasoning": "The failure is caused by a source change that breaks the test. Since the test file is unchanged and the diff could represent an intentional behavior change, we cannot definitively classify it as a regression. No environmental issue is indicated. Therefore the result is uncertain.",
+        "evidence_cited": [
+          "diff shows source change to subtraction",
+          "test unchanged historically passing",
+          "no commit message indicating intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 91.69500740000512,
+        "prompt_tokens": 1301,
+        "completion_tokens": 400,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_gen_1",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.7,
+        "reasoning": "The failure is caused by a source change that breaks the test. Since the test file is unchanged and the diff could represent an intentional behavior change, we cannot definitively classify it as a regression. No environmental issue is indicated. Therefore the result is uncertain.",
+        "evidence_cited": [
+          "diff shows source change to subtraction",
+          "test unchanged historically passing",
+          "no commit message indicating intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 91.69500740000512,
+        "prompt_tokens": 1301,
+        "completion_tokens": 400,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_gen_2",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "regression_gen_2",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_gen_2",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.9,
+        "reasoning": "The test was historically passing at the base commit and remains unchanged. The current diff modifies the source function `add` from addition to subtraction, which directly causes the test to fail. This indicates the test is asserting old behavior that the source change intentionally altered. Therefore the failure is a stale test.",
+        "evidence_cited": [
+          "diff line: def add(a, b): return a - b"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 30.886308600005577,
+        "prompt_tokens": 1303,
+        "completion_tokens": 709,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_gen_2",
+        "ground_truth": "REGRESSION",
+        "predicted": "STALE_TEST",
+        "confidence": 0.9,
+        "reasoning": "The test was historically passing at the base commit and remains unchanged. The current diff modifies the source function `add` from addition to subtraction, which directly causes the test to fail. This indicates the test is asserting old behavior that the source change intentionally altered. Therefore the failure is a stale test.",
+        "evidence_cited": [
+          "diff line: def add(a, b): return a - b"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 30.886308600005577,
+        "prompt_tokens": 1303,
+        "completion_tokens": 709,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_gen_3",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "regression_gen_3",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_gen_3",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "All reruns failed, so not flaky. The failure originates from the source file math_utils.py, which was modified in the current diff. The test file tests/test_math.py remains unchanged and historically passed. The diff changes the behavior of add from addition to subtraction, which could be an intentional update or an accidental bug. Without commit messages or additional context indicating intent, we cannot definitively classify this as a regression or a stale test. Therefore the appropriate classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows add changed to subtract",
+          "test unchanged",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 22.822333200005232,
+        "prompt_tokens": 1308,
+        "completion_tokens": 518,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_gen_3",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "All reruns failed, so not flaky. The failure originates from the source file math_utils.py, which was modified in the current diff. The test file tests/test_math.py remains unchanged and historically passed. The diff changes the behavior of add from addition to subtraction, which could be an intentional update or an accidental bug. Without commit messages or additional context indicating intent, we cannot definitively classify this as a regression or a stale test. Therefore the appropriate classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows add changed to subtract",
+          "test unchanged",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 22.822333200005232,
+        "prompt_tokens": 1308,
+        "completion_tokens": 518,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_gen_4",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "regression_gen_4",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_gen_4",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.8,
+        "reasoning": "The failure is caused by a change in the source file that the test now fails against. Since the test was historically passing and the diff modifies the function implementation, this is a regression candidate. However, the diff could represent an intentional change (e.g., a new requirement to subtract instead of add). Without commit messages or other signals confirming the intent, we cannot definitively classify it as a regression. Therefore, the appropriate verdict is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 flakiness probe reruns failed, no mixed results \u2192 not FLAKY",
+          "Stack trace shows assertion failure in tests/test_math.py:9, calling add(2,4) which returned -2",
+          "Diff shows math_utils.py changed from return a + b to return a - b",
+          "Test file unchanged, base commit (HEAD~1) passed",
+          "No commit message or other evidence indicating intentional behavior change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 75.78144489999977,
+        "prompt_tokens": 1312,
+        "completion_tokens": 531,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_gen_4",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.8,
+        "reasoning": "The failure is caused by a change in the source file that the test now fails against. Since the test was historically passing and the diff modifies the function implementation, this is a regression candidate. However, the diff could represent an intentional change (e.g., a new requirement to subtract instead of add). Without commit messages or other signals confirming the intent, we cannot definitively classify it as a regression. Therefore, the appropriate verdict is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 flakiness probe reruns failed, no mixed results \u2192 not FLAKY",
+          "Stack trace shows assertion failure in tests/test_math.py:9, calling add(2,4) which returned -2",
+          "Diff shows math_utils.py changed from return a + b to return a - b",
+          "Test file unchanged, base commit (HEAD~1) passed",
+          "No commit message or other evidence indicating intentional behavior change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 75.78144489999977,
+        "prompt_tokens": 1312,
+        "completion_tokens": 531,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "regression_gen_5",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "regression_gen_5",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "regression_gen_5",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "All reruns failed, so not flaky. The failure originates in math_utils.py, which was modified in the diff. The test file is unchanged and passed at the base commit. The diff changes the behavior of add from addition to subtraction, but we have no evidence that this change was intentional (no commit message or other signal). According to the rules, when a source change could be intentional and we cannot rule it out, we must classify as UNCERTAIN rather than assuming a regression.",
+        "evidence_cited": [
+          "diff shows add changed from addition to subtraction",
+          "test file unchanged and historically passed",
+          "no commit message indicating intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 39.43832660000771,
+        "prompt_tokens": 1302,
+        "completion_tokens": 511,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "regression_gen_5",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "All reruns failed, so not flaky. The failure originates in math_utils.py, which was modified in the diff. The test file is unchanged and passed at the base commit. The diff changes the behavior of add from addition to subtraction, but we have no evidence that this change was intentional (no commit message or other signal). According to the rules, when a source change could be intentional and we cannot rule it out, we must classify as UNCERTAIN rather than assuming a regression.",
+        "evidence_cited": [
+          "diff shows add changed from addition to subtraction",
+          "test file unchanged and historically passed",
+          "no commit message indicating intentional change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 39.43832660000771,
+        "prompt_tokens": 1302,
+        "completion_tokens": 511,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_gen_1",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "stale_test_gen_1",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_gen_1",
+        "ground_truth": "STALE_TEST",
+        "predicted": "REGRESSION",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a change in the source file api.py that alters the return value of get_status from 'OK' to 'ACTIVE'. The test file tests/test_api.py remains unchanged and historically passed at the base commit. Since the diff does not indicate an intentional behavior update and the test now fails, this is a regression.",
+        "evidence_cited": [
+          "diff shows get_status changed from 'OK' to 'ACTIVE'",
+          "test file unchanged",
+          "base commit test passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 46.87237859999004,
+        "prompt_tokens": 1298,
+        "completion_tokens": 255,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_gen_1",
+        "ground_truth": "STALE_TEST",
+        "predicted": "REGRESSION",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a change in the source file api.py that alters the return value of get_status from 'OK' to 'ACTIVE'. The test file tests/test_api.py remains unchanged and historically passed at the base commit. Since the diff does not indicate an intentional behavior update and the test now fails, this is a regression.",
+        "evidence_cited": [
+          "diff shows get_status changed from 'OK' to 'ACTIVE'",
+          "test file unchanged",
+          "base commit test passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 46.87237859999004,
+        "prompt_tokens": 1298,
+        "completion_tokens": 255,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_gen_2",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "stale_test_gen_2",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_gen_2",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is due to a source change that matches the test expectation. Since the diff could represent an intentional behavior change and we lack commit message or other evidence to rule it out, we cannot classify it as a regression. It is not a stale test because the test itself did not change. Therefore the correct classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows get_status changed from 'OK' to 'ACTIVE'",
+          "test file unchanged",
+          "base commit test passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 41.66453090000141,
+        "prompt_tokens": 1298,
+        "completion_tokens": 392,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_gen_2",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is due to a source change that matches the test expectation. Since the diff could represent an intentional behavior change and we lack commit message or other evidence to rule it out, we cannot classify it as a regression. It is not a stale test because the test itself did not change. Therefore the correct classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows get_status changed from 'OK' to 'ACTIVE'",
+          "test file unchanged",
+          "base commit test passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 41.66453090000141,
+        "prompt_tokens": 1298,
+        "completion_tokens": 392,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_gen_3",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "stale_test_gen_3",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_gen_3",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test file is unchanged and historically passed. The source file api.py was modified to return 'ACTIVE' instead of 'OK', which is the value the test expects. This indicates the test is stale relative to the intentional change in the source code.",
+        "evidence_cited": [
+          "diff line: def get_status(): return 'ACTIVE'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 13.10798220000288,
+        "prompt_tokens": 1293,
+        "completion_tokens": 370,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_gen_3",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test file is unchanged and historically passed. The source file api.py was modified to return 'ACTIVE' instead of 'OK', which is the value the test expects. This indicates the test is stale relative to the intentional change in the source code.",
+        "evidence_cited": [
+          "diff line: def get_status(): return 'ACTIVE'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 13.10798220000288,
+        "prompt_tokens": 1293,
+        "completion_tokens": 370,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_gen_4",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "stale_test_gen_4",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_gen_4",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.7,
+        "reasoning": "The failure is caused by a change in the source file that the test does not reflect. The test historically passed and the diff modifies the behavior. However, without evidence that the change was intentional, we cannot definitively classify it as a regression. Therefore, the appropriate verdict is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 rerun results failed, no mixed results \u2192 not FLAKY.",
+          "Stack trace shows assertion failure: get_status() returned 'ACTIVE' but test expects 'OK'.",
+          "Diff shows source file api.py changed from returning 'OK' to 'ACTIVE', test file unchanged.",
+          "Base commit test passed, current commit fails.",
+          "No commit message or other evidence indicating intentional behavior change."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 49.424400700008846,
+        "prompt_tokens": 1291,
+        "completion_tokens": 581,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_gen_4",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.7,
+        "reasoning": "The failure is caused by a change in the source file that the test does not reflect. The test historically passed and the diff modifies the behavior. However, without evidence that the change was intentional, we cannot definitively classify it as a regression. Therefore, the appropriate verdict is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 rerun results failed, no mixed results \u2192 not FLAKY.",
+          "Stack trace shows assertion failure: get_status() returned 'ACTIVE' but test expects 'OK'.",
+          "Diff shows source file api.py changed from returning 'OK' to 'ACTIVE', test file unchanged.",
+          "Base commit test passed, current commit fails.",
+          "No commit message or other evidence indicating intentional behavior change."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 49.424400700008846,
+        "prompt_tokens": 1291,
+        "completion_tokens": 581,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "stale_test_gen_5",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "stale_test_gen_5",
+        "ground_truth": "STALE_TEST",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "stale_test_gen_5",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test file tests/test_api.py is unchanged and historically passed at the base commit. The current diff modifies the source file api.py, changing get_status() to return 'ACTIVE' instead of the expected 'OK'. The failure is an assertion mismatch caused by this intentional change in the source code. According to the rules, when a test asserts old behavior that has been intentionally updated in the current diff, the failure is classified as STALE_TEST. The diff line explicitly shows the behavior change, providing the required evidence. No other evidence suggests an environment issue or regression. Therefore the correct classification is STALE_TEST.",
+        "evidence_cited": [
+          "diff line '+def get_status(): return 'ACTIVE'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 52.55321540001023,
+        "prompt_tokens": 1291,
+        "completion_tokens": 592,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "stale_test_gen_5",
+        "ground_truth": "STALE_TEST",
+        "predicted": "STALE_TEST",
+        "confidence": 0.95,
+        "reasoning": "The test file tests/test_api.py is unchanged and historically passed at the base commit. The current diff modifies the source file api.py, changing get_status() to return 'ACTIVE' instead of the expected 'OK'. The failure is an assertion mismatch caused by this intentional change in the source code. According to the rules, when a test asserts old behavior that has been intentionally updated in the current diff, the failure is classified as STALE_TEST. The diff line explicitly shows the behavior change, providing the required evidence. No other evidence suggests an environment issue or regression. Therefore the correct classification is STALE_TEST.",
+        "evidence_cited": [
+          "diff line '+def get_status(): return 'ACTIVE'"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 52.55321540001023,
+        "prompt_tokens": 1291,
+        "completion_tokens": 592,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_gen_1",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "environment_gen_1",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_gen_1",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by an environment variable missing, which is outside the application's own logic. The current diff does not touch code related to that failure. Therefore the failure is classified as ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None, indicating missing environment variable.",
+          "Diff only modifies db.py, not test or any code that sets/uses DB_PASS environment variable."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 50.72696359999827,
+        "prompt_tokens": 1526,
+        "completion_tokens": 420,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_gen_1",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by an environment variable missing, which is outside the application's own logic. The current diff does not touch code related to that failure. Therefore the failure is classified as ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None, indicating missing environment variable.",
+          "Diff only modifies db.py, not test or any code that sets/uses DB_PASS environment variable."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 50.72696359999827,
+        "prompt_tokens": 1526,
+        "completion_tokens": 420,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_gen_2",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "environment_gen_2",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_gen_2",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is due to a missing environment variable, which is outside the application's own logic. The diff does not modify any code related to environment variable handling. Therefore, the failure is classified as ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None, indicating missing environment variable.",
+          "Diff only touches db.py, not test file or environment setup code."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 34.85318360000383,
+        "prompt_tokens": 1522,
+        "completion_tokens": 370,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_gen_2",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is due to a missing environment variable, which is outside the application's own logic. The diff does not modify any code related to environment variable handling. Therefore, the failure is classified as ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None, indicating missing environment variable.",
+          "Diff only touches db.py, not test file or environment setup code."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 34.85318360000383,
+        "prompt_tokens": 1522,
+        "completion_tokens": 370,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_gen_3",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "environment_gen_3",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_gen_3",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "All reruns failed, so not flaky. The failure is due to a missing environment variable, which is outside the application logic. The diff does not modify any code that would affect the environment variable lookup. Therefore the failure is classified as ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None",
+          "Diff only changes db.connect, not environment variable handling"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 13.978600799993728,
+        "prompt_tokens": 1522,
+        "completion_tokens": 266,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_gen_3",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "All reruns failed, so not flaky. The failure is due to a missing environment variable, which is outside the application logic. The diff does not modify any code that would affect the environment variable lookup. Therefore the failure is classified as ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None",
+          "Diff only changes db.connect, not environment variable handling"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 13.978600799993728,
+        "prompt_tokens": 1522,
+        "completion_tokens": 266,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_gen_4",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "environment_gen_4",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_gen_4",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "All rerun results failed, so not flaky. The failure originates from a missing environment variable, which is an external dependency. The diff does not modify any code related to environment variable handling, so the failure is due to environment, not a regression or stale test.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None, indicating missing environment variable.",
+          "Diff touches db.py but does not modify any code that would affect environment variable handling or test logic."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 43.65034349999041,
+        "prompt_tokens": 1520,
+        "completion_tokens": 396,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_gen_4",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "All rerun results failed, so not flaky. The failure originates from a missing environment variable, which is an external dependency. The diff does not modify any code related to environment variable handling, so the failure is due to environment, not a regression or stale test.",
+        "evidence_cited": [
+          "Stack trace shows os.environ.get('DB_PASS') returned None, indicating missing environment variable.",
+          "Diff touches db.py but does not modify any code that would affect environment variable handling or test logic."
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 43.65034349999041,
+        "prompt_tokens": 1520,
+        "completion_tokens": 396,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "environment_gen_5",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "environment_gen_5",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "environment_gen_5",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "All reruns failed, so not flaky. The failure is caused by a missing environment variable, which is outside the application's logic. The diff does not modify any code that would affect this environment variable. Therefore the failure is classified as an environment issue.",
+        "evidence_cited": [
+          "Stack trace shows assertion on os.environ.get('DB_PASS') failing; diff only changes db.connect, not env var handling"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 18.64984660000482,
+        "prompt_tokens": 1515,
+        "completion_tokens": 241,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "environment_gen_5",
+        "ground_truth": "ENVIRONMENT",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "All reruns failed, so not flaky. The failure is caused by a missing environment variable, which is outside the application's logic. The diff does not modify any code that would affect this environment variable. Therefore the failure is classified as an environment issue.",
+        "evidence_cited": [
+          "Stack trace shows assertion on os.environ.get('DB_PASS') failing; diff only changes db.connect, not env var handling"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 18.64984660000482,
+        "prompt_tokens": 1515,
+        "completion_tokens": 241,
+        "base_commit_test_result": "FAILED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_gen_1",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "uncertain_gen_1",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_gen_1",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is due to a change in process.py that altered the return value from 10 to 20. The test still expects 10. The diff does not provide evidence that this change was intentional; the commit message is not available, and the change could plausibly be accidental. According to the rules, without clear evidence that the change was intentional, we cannot confidently classify this as a regression. Therefore the classification is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 reruns failed (not mixed)",
+          "Stack trace shows assertion failure in process.py",
+          "process.py was modified in diff",
+          "Test file unchanged and historically passing"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 29.885172800000873,
+        "prompt_tokens": 1299,
+        "completion_tokens": 694,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_gen_1",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is due to a change in process.py that altered the return value from 10 to 20. The test still expects 10. The diff does not provide evidence that this change was intentional; the commit message is not available, and the change could plausibly be accidental. According to the rules, without clear evidence that the change was intentional, we cannot confidently classify this as a regression. Therefore the classification is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 reruns failed (not mixed)",
+          "Stack trace shows assertion failure in process.py",
+          "process.py was modified in diff",
+          "Test file unchanged and historically passing"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 29.885172800000873,
+        "prompt_tokens": 1299,
+        "completion_tokens": 694,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_gen_2",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "uncertain_gen_2",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_gen_2",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is reproducible (all reruns failed) and originates from a change in the source file. The test was historically passing and unchanged. The diff changes the return value, but the commit message/comment does not indicate an intentional behavior change. According to the rules, without clear evidence that the change was intentional, we cannot confidently classify it as a regression. Therefore the appropriate verdict is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 reruns failed, so not flakey",
+          "Stack trace shows assertion failure, not import or env error, so not environment",
+          "Diff modifies process.py return value from 10 to 20, test unchanged and historically passing, but diff comment suggests only comment change, no commit message indicating intentional behavior change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 29.309138299999177,
+        "prompt_tokens": 1301,
+        "completion_tokens": 527,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_gen_2",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is reproducible (all reruns failed) and originates from a change in the source file. The test was historically passing and unchanged. The diff changes the return value, but the commit message/comment does not indicate an intentional behavior change. According to the rules, without clear evidence that the change was intentional, we cannot confidently classify it as a regression. Therefore the appropriate verdict is UNCERTAIN.",
+        "evidence_cited": [
+          "All 5 reruns failed, so not flakey",
+          "Stack trace shows assertion failure, not import or env error, so not environment",
+          "Diff modifies process.py return value from 10 to 20, test unchanged and historically passing, but diff comment suggests only comment change, no commit message indicating intentional behavior change"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 29.309138299999177,
+        "prompt_tokens": 1301,
+        "completion_tokens": 527,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_gen_3",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "uncertain_gen_3",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_gen_3",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "All reruns failed, so not flaky. Stack trace is an assertion failure, not an environment error. The failure points to process.py, which was modified in the current diff. The test was historically passing and unchanged. The diff changes the return value from 10 to 20, but the commit message and context do not indicate an intentional behavior change. According to the rules, without evidence that the change was intentional, we cannot confidently label it a regression. Therefore the correct classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows process.py return changed from 10 to 20",
+          "test file unchanged",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 28.017574899989995,
+        "prompt_tokens": 1295,
+        "completion_tokens": 464,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_gen_3",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "All reruns failed, so not flaky. Stack trace is an assertion failure, not an environment error. The failure points to process.py, which was modified in the current diff. The test was historically passing and unchanged. The diff changes the return value from 10 to 20, but the commit message and context do not indicate an intentional behavior change. According to the rules, without evidence that the change was intentional, we cannot confidently label it a regression. Therefore the correct classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows process.py return changed from 10 to 20",
+          "test file unchanged",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 28.017574899989995,
+        "prompt_tokens": 1295,
+        "completion_tokens": 464,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_gen_4",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "uncertain_gen_4",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_gen_4",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "REGRESSION",
+        "confidence": 0.95,
+        "reasoning": "The test asserts run() == 10, but the current diff changes process.run() to return 20. The test file has not changed and passed at the base commit. The change in source code directly causes the failure, indicating a regression. No evidence suggests the change was intentional. Therefore the failure is classified as a REGRESSION.",
+        "evidence_cited": [
+          "diff shows return 20 instead of 10",
+          "test unchanged and historically passed",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 17.21237320000364,
+        "prompt_tokens": 1294,
+        "completion_tokens": 342,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_gen_4",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "REGRESSION",
+        "confidence": 0.95,
+        "reasoning": "The test asserts run() == 10, but the current diff changes process.run() to return 20. The test file has not changed and passed at the base commit. The change in source code directly causes the failure, indicating a regression. No evidence suggests the change was intentional. Therefore the failure is classified as a REGRESSION.",
+        "evidence_cited": [
+          "diff shows return 20 instead of 10",
+          "test unchanged and historically passed",
+          "base commit passed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 17.21237320000364,
+        "prompt_tokens": 1294,
+        "completion_tokens": 342,
+        "base_commit_test_result": "PASSED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "uncertain_gen_5",
+      "split": "test",
+      "rules_only": {
+        "scenario_id": "uncertain_gen_5",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "uncertain_gen_5",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is due to a change in the source file that alters the expected return value. The test itself is unchanged and historically passed. The diff does not provide clear evidence that the change was intentional (no commit message or other signal). According to the rules, when it is unclear whether the change was intentional or accidental, the correct classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows run() changed from 10 to 20",
+          "test file unchanged",
+          "historically passed at base commit"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 21.22774560000107,
+        "prompt_tokens": 1293,
+        "completion_tokens": 508,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "uncertain_gen_5",
+        "ground_truth": "UNCERTAIN",
+        "predicted": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "The failure is due to a change in the source file that alters the expected return value. The test itself is unchanged and historically passed. The diff does not provide clear evidence that the change was intentional (no commit message or other signal). According to the rules, when it is unclear whether the change was intentional or accidental, the correct classification is UNCERTAIN.",
+        "evidence_cited": [
+          "diff shows run() changed from 10 to 20",
+          "test file unchanged",
+          "historically passed at base commit"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 21.22774560000107,
+        "prompt_tokens": 1293,
+        "completion_tokens": 508,
+        "base_commit_test_result": "PASSED",
+        "correct": true,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "markupsafe_real_world_a009444",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "markupsafe_real_world_a009444",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (collections), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'collections'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "markupsafe_real_world_a009444",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a missing import in the external dependency markupsafe, which is incompatible with the Python 3.11 runtime. The current diff does not modify markupsafe or any related code, so the issue is environmental rather than a regression or stale test.",
+        "evidence_cited": [
+          "ImportError: cannot import name 'Mapping' from 'collections'",
+          "stack trace points to markupsafe/__init__.py",
+          "diff only touches setup.cfg, not markupsafe"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 16.686174200003734,
+        "prompt_tokens": 1425,
+        "completion_tokens": 285,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "markupsafe_real_world_a009444",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (collections), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'collections'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "urllib3_real_world_c420e26",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "evidence_gatherer: Evidence gathering failed: 'NoneType' object has no attribute 'splitlines'"
+    },
+    {
+      "scenario_id": "urllib3_real_world_2bdcc44",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: MALFORMED_TOOL_CALL: Classifier response did not contain any tool calls."
+    },
+    {
+      "scenario_id": "urllib3_real_world_fc76bcb",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "urllib3_real_world_fc76bcb",
+        "ground_truth": "REGRESSION",
+        "predicted": "UNCERTAIN",
+        "confidence": 1.0,
+        "reasoning": "Fallback to UNCERTAIN because no deterministic rule fired.",
+        "evidence_cited": [
+          "no deterministic rule fired"
+        ],
+        "actual_model_used": "rules_only_fallback",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "urllib3_real_world_fc76bcb",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a missing external package (urllib3). The current diff does not touch any code that would affect this import, so the issue is environmental, not a regression or flaky test.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError: urllib3",
+          "Diff does not modify any source file that imports urllib3"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 31.909241899993503,
+        "prompt_tokens": 9687,
+        "completion_tokens": 463,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "urllib3_real_world_fc76bcb",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a missing external package (urllib3). The current diff does not touch any code that would affect this import, so the issue is environmental, not a regression or flaky test.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError: urllib3",
+          "Diff does not modify any source file that imports urllib3"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 31.909241899993503,
+        "prompt_tokens": 9687,
+        "completion_tokens": 463,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "urllib3_real_world_c19571d",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "urllib3_real_world_c19571d",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (urllib3), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'urllib3'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "urllib3_real_world_c19571d",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is caused by a missing dependency (urllib3) that is not part of the application code. The current diff only updates CI workflow files and does not modify any source or test files that could introduce the error. The stack trace indicates the error occurs during import of urllib3, which is an external package. According to the rules, this is an ENVIRONMENT failure.",
+        "evidence_cited": [
+          "ModuleNotFoundError: No module named 'urllib3' in stack trace",
+          "diff only touches .github/workflows files, not source or test files"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 31.935753099998692,
+        "prompt_tokens": 5245,
+        "completion_tokens": 329,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "urllib3_real_world_c19571d",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (urllib3), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'urllib3'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "flask_real_world_df201ed",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "flask_real_world_df201ed",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (js_example), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'js_example'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "flask_real_world_df201ed",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is due to a missing module, which is an environment issue. The diff does not modify any source code that could affect this import, so the problem is not a regression or stale test. All reruns failed, so not flakey. Therefore the correct classification is ENVIRONMENT.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError for 'js_example'",
+          "Diff only touches .github/workflows/tests.yaml, not source files"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 12.915483299992047,
+        "prompt_tokens": 1485,
+        "completion_tokens": 334,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "flask_real_world_df201ed",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (js_example), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'js_example'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "marshmallow_real_world_256f0aa",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "marshmallow_real_world_256f0aa",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "marshmallow_real_world_256f0aa",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.99,
+        "reasoning": "The failure originates from a missing external dependency, not from changes in the codebase. The diff touches only typing improvements and changelog updates, none of which affect the import of simplejson. According to the rules, this is classified as an ENVIRONMENT failure.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError for 'simplejson'",
+          "Diff does not modify any code that imports or uses simplejson"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 26.926759299996775,
+        "prompt_tokens": 3798,
+        "completion_tokens": 301,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "marshmallow_real_world_256f0aa",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "marshmallow_real_world_3bc191a",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "marshmallow_real_world_3bc191a",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "marshmallow_real_world_3bc191a",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.95,
+        "reasoning": "The failure is due to a missing external package (simplejson) that the test imports. The current diff does not modify any code that would resolve this missing dependency, nor does it add or remove the dependency from the environment. According to the rules, this is an ENVIRONMENT failure.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError for 'simplejson'",
+          "Diff only touches pyproject.toml, not tests or source code",
+          "Missing dependency is not addressed by current diff"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 15.028219700005138,
+        "prompt_tokens": 3629,
+        "completion_tokens": 359,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "marshmallow_real_world_3bc191a",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "marshmallow_real_world_72ac4a0",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "marshmallow_real_world_72ac4a0",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "marshmallow_real_world_72ac4a0",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.99,
+        "reasoning": "The failure is caused by a missing external dependency (simplejson). The current diff does not touch any code related to that import, so per the rules this is an ENVIRONMENT failure.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError: No module named 'simplejson'",
+          "Diff does not modify any code that imports or uses simplejson"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 20.576513299994986,
+        "prompt_tokens": 4751,
+        "completion_tokens": 310,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "marshmallow_real_world_72ac4a0",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "marshmallow_real_world_024b5d0",
+      "split": "real_world",
+      "rules_only": {
+        "scenario_id": "marshmallow_real_world_024b5d0",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_only"
+      },
+      "llm_only": {
+        "scenario_id": "marshmallow_real_world_024b5d0",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 0.9,
+        "reasoning": "The failure is caused by a missing external dependency (simplejson). The current diff does not touch the code that imports or uses simplejson, so the failure is due to the environment, not a code change. The flakiness probe shows all runs failed, not a mix, so it is not classified as FLAKY.",
+        "evidence_cited": [
+          "Stack trace shows ModuleNotFoundError for 'simplejson' in tests/base.py",
+          "Diff does not modify tests/base.py or any code that imports simplejson",
+          "All rerun results failed, not mixed"
+        ],
+        "actual_model_used": "openai/gpt-oss-20b:free",
+        "latency_seconds": 22.42376730000251,
+        "prompt_tokens": 5566,
+        "completion_tokens": 394,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "llm_only"
+      },
+      "rules_llm": {
+        "scenario_id": "marshmallow_real_world_024b5d0",
+        "ground_truth": "REGRESSION",
+        "predicted": "ENVIRONMENT",
+        "confidence": 1.0,
+        "reasoning": "The test failed due to a missing module (simplejson), but the current diff does not touch any files related to this failure. This indicates a broken environment rather than a code regression.",
+        "evidence_cited": [
+          "stdout shows module error for 'simplejson'",
+          "diff does not touch related files"
+        ],
+        "actual_model_used": "deterministic_rule",
+        "latency_seconds": null,
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "base_commit_test_result": "FAILED",
+        "correct": false,
+        "pipeline_error": null,
+        "mode": "rules_llm"
+      }
+    },
+    {
+      "scenario_id": "marshmallow_real_world_252090c",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786752000000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    },
+    {
+      "scenario_id": "tqdm_real_world_238501f",
+      "ground_truth": "REGRESSION",
+      "pipeline_error": "classifier: Classifier API call failed after 3 rate-limit/5xx attempts: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1786752000000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None}}, 'user_id': 'user_3HaMVGlFgPhlIjyW1gQBQZkbLIu'}"
+    }
+  ],
+  "accuracies": {
+    "All": {
+      "rules_only": {
+        "accuracy": 0.32653061224489793,
+        "bootstrap_ci_95": [
+          0.20408163265306123,
+          0.46938775510204084
+        ]
+      },
+      "llm_only": {
+        "accuracy": 0.5510204081632653,
+        "bootstrap_ci_95": [
+          0.40816326530612246,
+          0.6938775510204082
+        ]
+      },
+      "rules_llm": {
+        "accuracy": 0.5510204081632653,
+        "bootstrap_ci_95": [
+          0.40816326530612246,
+          0.6938775510204082
+        ]
+      }
+    },
+    "Dev": {
+      "rules_only": {
+        "accuracy": 0.375,
+        "bootstrap_ci_95": [
+          0.125,
+          0.625
+        ]
+      },
+      "llm_only": {
+        "accuracy": 0.6875,
+        "bootstrap_ci_95": [
+          0.4375,
+          0.875
+        ]
+      },
+      "rules_llm": {
+        "accuracy": 0.6875,
+        "bootstrap_ci_95": [
+          0.4375,
+          0.9375
+        ]
+      }
+    },
+    "Test": {
+      "rules_only": {
+        "accuracy": 0.4,
+        "bootstrap_ci_95": [
+          0.2,
+          0.6
+        ]
+      },
+      "llm_only": {
+        "accuracy": 0.64,
+        "bootstrap_ci_95": [
+          0.44,
+          0.84
+        ]
+      },
+      "rules_llm": {
+        "accuracy": 0.64,
+        "bootstrap_ci_95": [
+          0.44,
+          0.84
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "All": {
+      "rules_only": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "STALE_TEST": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "ENVIRONMENT": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.21212121212121213,
+          "recall": 1.0
+        }
+      },
+      "llm_only": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.3333333333333333,
+          "recall": 0.058823529411764705
+        },
+        "STALE_TEST": {
+          "precision": 0.5,
+          "recall": 0.6666666666666666
+        },
+        "ENVIRONMENT": {
+          "precision": 0.4666666666666667,
+          "recall": 1.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.4,
+          "recall": 0.5714285714285714
+        }
+      },
+      "rules_llm": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.3333333333333333,
+          "recall": 0.058823529411764705
+        },
+        "STALE_TEST": {
+          "precision": 0.5,
+          "recall": 0.6666666666666666
+        },
+        "ENVIRONMENT": {
+          "precision": 0.4666666666666667,
+          "recall": 1.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.4,
+          "recall": 0.5714285714285714
+        }
+      }
+    },
+    "Dev": {
+      "rules_only": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "STALE_TEST": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "ENVIRONMENT": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0
+        }
+      },
+      "llm_only": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "STALE_TEST": {
+          "precision": 0.4444444444444444,
+          "recall": 1.0
+        },
+        "ENVIRONMENT": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      },
+      "rules_llm": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "STALE_TEST": {
+          "precision": 0.4444444444444444,
+          "recall": 1.0
+        },
+        "ENVIRONMENT": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    "Test": {
+      "rules_only": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "STALE_TEST": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "ENVIRONMENT": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.25,
+          "recall": 1.0
+        }
+      },
+      "llm_only": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "STALE_TEST": {
+          "precision": 0.6666666666666666,
+          "recall": 0.4
+        },
+        "ENVIRONMENT": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.4,
+          "recall": 0.8
+        }
+      },
+      "rules_llm": {
+        "FLAKY": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "REGRESSION": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "STALE_TEST": {
+          "precision": 0.6666666666666666,
+          "recall": 0.4
+        },
+        "ENVIRONMENT": {
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "UNCERTAIN": {
+          "precision": 0.4,
+          "recall": 0.8
+        }
+      }
+    }
+  },
+  "total_scored": 49,
+  "pipeline_error_count": 5,
+  "malformed_tool_call_count": 2
+}

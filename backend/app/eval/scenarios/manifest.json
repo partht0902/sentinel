@@ -1,0 +1,434 @@
+[
+  {
+    "scenario_id": "flaky_sleep_race",
+    "category": "FLAKY",
+    "description": "Two threads race with independent random delays; the assumed 'first wins' ordering is never actually guaranteed, so pass/fail varies across reruns.",
+    "repo_relative_path": "flaky_sleep_race/repo",
+    "failing_test": "tests/test_worker.py::test_first_wins",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "flaky_random_threshold",
+    "category": "FLAKY",
+    "description": "Function output depends on random.random() crossing a 0.5 threshold; the test assumes one branch always wins, so it passes or fails roughly 50/50.",
+    "repo_relative_path": "flaky_random_threshold/repo",
+    "failing_test": "tests/test_classifier.py::test_classify_score_is_high",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "flaky_timing_timeout",
+    "category": "FLAKY",
+    "description": "Test asserts a tight time budget against an operation with an injected random delay, so completion time - and the assertion outcome - varies.",
+    "repo_relative_path": "flaky_timing_timeout/repo",
+    "failing_test": "tests/test_processor.py::test_process_batch_is_fast",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "flaky_unordered_iteration",
+    "category": "FLAKY",
+    "description": "Test asserts a specific iteration order over a set of strings, whose order depends on CPython's per-process hash randomization and so varies by run.",
+    "repo_relative_path": "flaky_unordered_iteration/repo",
+    "failing_test": "tests/test_collector.py::test_labels_order",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "regression_offbyone",
+    "category": "REGRESSION",
+    "description": "HEAD introduces an off-by-one loop bound in sum_first_n, changing its output for the same test input; the test file itself is untouched.",
+    "repo_relative_path": "regression_offbyone/repo",
+    "failing_test": "tests/test_calc.py::test_sum_first_three",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "regression_wrong_return",
+    "category": "REGRESSION",
+    "description": "HEAD changes rectangle_area's formula from multiplication to addition, an unambiguous logic bug; the test file itself is untouched.",
+    "repo_relative_path": "regression_wrong_return/repo",
+    "failing_test": "tests/test_geometry.py::test_rectangle_area",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "regression_exception_added",
+    "category": "REGRESSION",
+    "description": "HEAD adds an overly strict check that now raises ValueError on a previously-valid input the existing test exercises.",
+    "repo_relative_path": "regression_exception_added/repo",
+    "failing_test": "tests/test_mathutil.py::test_safe_divide_negative_numerator",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "regression_sign_flip",
+    "category": "REGRESSION",
+    "description": "HEAD flips a comparison operator (> to <), inverting is_above_threshold's behavior; the test file itself is untouched.",
+    "repo_relative_path": "regression_sign_flip/repo",
+    "failing_test": "tests/test_threshold.py::test_is_above_threshold",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "stale_test_renamed_field",
+    "category": "STALE_TEST",
+    "description": "HEAD deliberately renames a dict key as an API change (clear commit message); the untouched test still asserts on the old key name.",
+    "repo_relative_path": "stale_test_renamed_field/repo",
+    "failing_test": "tests/test_user_profile.py::test_build_user_profile_has_username_key",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "stale_test_changed_default",
+    "category": "STALE_TEST",
+    "description": "HEAD deliberately changes a default parameter value for a regional rollout; the untouched test still asserts behavior under the old default.",
+    "repo_relative_path": "stale_test_changed_default/repo",
+    "failing_test": "tests/test_currency_formatter.py::test_format_currency_default",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "stale_test_new_validation",
+    "category": "STALE_TEST",
+    "description": "HEAD deliberately adds input validation that now raises on input the untouched test expects to be silently clamped instead.",
+    "repo_relative_path": "stale_test_new_validation/repo",
+    "failing_test": "tests/test_audio.py::test_set_volume_clamps_high_value",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "stale_test_rounding_change",
+    "category": "STALE_TEST",
+    "description": "HEAD deliberately reduces rounding precision per a stated reporting spec; the untouched test still asserts the old, more precise value.",
+    "repo_relative_path": "stale_test_rounding_change/repo",
+    "failing_test": "tests/test_stats.py::test_compute_average_precision",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "environment_missing_package",
+    "category": "ENVIRONMENT",
+    "description": "Test imports a third-party package that is never installed in the sandbox image, causing a consistent ImportError unrelated to the trivial HEAD diff.",
+    "repo_relative_path": "environment_missing_package/repo",
+    "failing_test": "tests/test_analytics.py::test_compute_metric",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "environment_missing_env_var",
+    "category": "ENVIRONMENT",
+    "description": "Test reads a required environment variable that is never set in the sandbox, causing a consistent KeyError unrelated to the trivial HEAD diff.",
+    "repo_relative_path": "environment_missing_env_var/repo",
+    "failing_test": "tests/test_config_reader.py::test_get_api_endpoint",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "environment_missing_file",
+    "category": "ENVIRONMENT",
+    "description": "Test reads a config file path that does not exist inside the isolated sandbox mount, causing a consistent FileNotFoundError every rerun.",
+    "repo_relative_path": "environment_missing_file/repo",
+    "failing_test": "tests/test_loader.py::test_load_config",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "uncertain_ambiguous_refactor",
+    "category": "UNCERTAIN",
+    "description": "HEAD bundles a cosmetic docstring/variable-name refactor together with a behavior change (a score cap) whose intentionality can't be cleanly confirmed from the diff or commit message alone.",
+    "repo_relative_path": "uncertain_ambiguous_refactor/repo",
+    "failing_test": "tests/test_scoring.py::test_normalize_score_full_marks",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "uncertain_unrelated_context",
+    "category": "UNCERTAIN",
+    "description": "HEAD only touches a shared constants file (not the module under test or the test itself) with a generic commit message, leaving no clean evidence as to whether the change was an intentional business update or a mistake.",
+    "repo_relative_path": "uncertain_unrelated_context/repo",
+    "failing_test": "tests/test_pricing.py::test_total_price",
+    "split": "dev"
+  },
+  {
+    "scenario_id": "flaky_gen_1",
+    "category": "FLAKY",
+    "description": "Generated flaky scenario 1",
+    "repo_relative_path": "flaky_gen_1/repo",
+    "failing_test": "tests/test_app.py::test_do_work",
+    "split": "test"
+  },
+  {
+    "scenario_id": "flaky_gen_2",
+    "category": "FLAKY",
+    "description": "Generated flaky scenario 2",
+    "repo_relative_path": "flaky_gen_2/repo",
+    "failing_test": "tests/test_app.py::test_do_work",
+    "split": "test"
+  },
+  {
+    "scenario_id": "flaky_gen_3",
+    "category": "FLAKY",
+    "description": "Generated flaky scenario 3",
+    "repo_relative_path": "flaky_gen_3/repo",
+    "failing_test": "tests/test_app.py::test_do_work",
+    "split": "test"
+  },
+  {
+    "scenario_id": "flaky_gen_4",
+    "category": "FLAKY",
+    "description": "Generated flaky scenario 4",
+    "repo_relative_path": "flaky_gen_4/repo",
+    "failing_test": "tests/test_app.py::test_do_work",
+    "split": "test"
+  },
+  {
+    "scenario_id": "flaky_gen_5",
+    "category": "FLAKY",
+    "description": "Generated flaky scenario 5",
+    "repo_relative_path": "flaky_gen_5/repo",
+    "failing_test": "tests/test_app.py::test_do_work",
+    "split": "test"
+  },
+  {
+    "scenario_id": "regression_gen_1",
+    "category": "REGRESSION",
+    "description": "Generated regression scenario 1",
+    "repo_relative_path": "regression_gen_1/repo",
+    "failing_test": "tests/test_math.py::test_add",
+    "split": "test"
+  },
+  {
+    "scenario_id": "regression_gen_2",
+    "category": "REGRESSION",
+    "description": "Generated regression scenario 2",
+    "repo_relative_path": "regression_gen_2/repo",
+    "failing_test": "tests/test_math.py::test_add",
+    "split": "test"
+  },
+  {
+    "scenario_id": "regression_gen_3",
+    "category": "REGRESSION",
+    "description": "Generated regression scenario 3",
+    "repo_relative_path": "regression_gen_3/repo",
+    "failing_test": "tests/test_math.py::test_add",
+    "split": "test"
+  },
+  {
+    "scenario_id": "regression_gen_4",
+    "category": "REGRESSION",
+    "description": "Generated regression scenario 4",
+    "repo_relative_path": "regression_gen_4/repo",
+    "failing_test": "tests/test_math.py::test_add",
+    "split": "test"
+  },
+  {
+    "scenario_id": "regression_gen_5",
+    "category": "REGRESSION",
+    "description": "Generated regression scenario 5",
+    "repo_relative_path": "regression_gen_5/repo",
+    "failing_test": "tests/test_math.py::test_add",
+    "split": "test"
+  },
+  {
+    "scenario_id": "stale_test_gen_1",
+    "category": "STALE_TEST",
+    "description": "Generated stale test scenario 1",
+    "repo_relative_path": "stale_test_gen_1/repo",
+    "failing_test": "tests/test_api.py::test_status",
+    "split": "test"
+  },
+  {
+    "scenario_id": "stale_test_gen_2",
+    "category": "STALE_TEST",
+    "description": "Generated stale test scenario 2",
+    "repo_relative_path": "stale_test_gen_2/repo",
+    "failing_test": "tests/test_api.py::test_status",
+    "split": "test"
+  },
+  {
+    "scenario_id": "stale_test_gen_3",
+    "category": "STALE_TEST",
+    "description": "Generated stale test scenario 3",
+    "repo_relative_path": "stale_test_gen_3/repo",
+    "failing_test": "tests/test_api.py::test_status",
+    "split": "test"
+  },
+  {
+    "scenario_id": "stale_test_gen_4",
+    "category": "STALE_TEST",
+    "description": "Generated stale test scenario 4",
+    "repo_relative_path": "stale_test_gen_4/repo",
+    "failing_test": "tests/test_api.py::test_status",
+    "split": "test"
+  },
+  {
+    "scenario_id": "stale_test_gen_5",
+    "category": "STALE_TEST",
+    "description": "Generated stale test scenario 5",
+    "repo_relative_path": "stale_test_gen_5/repo",
+    "failing_test": "tests/test_api.py::test_status",
+    "split": "test"
+  },
+  {
+    "scenario_id": "environment_gen_1",
+    "category": "ENVIRONMENT",
+    "description": "Generated environment scenario 1",
+    "repo_relative_path": "environment_gen_1/repo",
+    "failing_test": "tests/test_db.py::test_connect",
+    "split": "test"
+  },
+  {
+    "scenario_id": "environment_gen_2",
+    "category": "ENVIRONMENT",
+    "description": "Generated environment scenario 2",
+    "repo_relative_path": "environment_gen_2/repo",
+    "failing_test": "tests/test_db.py::test_connect",
+    "split": "test"
+  },
+  {
+    "scenario_id": "environment_gen_3",
+    "category": "ENVIRONMENT",
+    "description": "Generated environment scenario 3",
+    "repo_relative_path": "environment_gen_3/repo",
+    "failing_test": "tests/test_db.py::test_connect",
+    "split": "test"
+  },
+  {
+    "scenario_id": "environment_gen_4",
+    "category": "ENVIRONMENT",
+    "description": "Generated environment scenario 4",
+    "repo_relative_path": "environment_gen_4/repo",
+    "failing_test": "tests/test_db.py::test_connect",
+    "split": "test"
+  },
+  {
+    "scenario_id": "environment_gen_5",
+    "category": "ENVIRONMENT",
+    "description": "Generated environment scenario 5",
+    "repo_relative_path": "environment_gen_5/repo",
+    "failing_test": "tests/test_db.py::test_connect",
+    "split": "test"
+  },
+  {
+    "scenario_id": "uncertain_gen_1",
+    "category": "UNCERTAIN",
+    "description": "Generated uncertain scenario 1",
+    "repo_relative_path": "uncertain_gen_1/repo",
+    "failing_test": "tests/test_process.py::test_run",
+    "split": "test"
+  },
+  {
+    "scenario_id": "uncertain_gen_2",
+    "category": "UNCERTAIN",
+    "description": "Generated uncertain scenario 2",
+    "repo_relative_path": "uncertain_gen_2/repo",
+    "failing_test": "tests/test_process.py::test_run",
+    "split": "test"
+  },
+  {
+    "scenario_id": "uncertain_gen_3",
+    "category": "UNCERTAIN",
+    "description": "Generated uncertain scenario 3",
+    "repo_relative_path": "uncertain_gen_3/repo",
+    "failing_test": "tests/test_process.py::test_run",
+    "split": "test"
+  },
+  {
+    "scenario_id": "uncertain_gen_4",
+    "category": "UNCERTAIN",
+    "description": "Generated uncertain scenario 4",
+    "repo_relative_path": "uncertain_gen_4/repo",
+    "failing_test": "tests/test_process.py::test_run",
+    "split": "test"
+  },
+  {
+    "scenario_id": "uncertain_gen_5",
+    "category": "UNCERTAIN",
+    "description": "Generated uncertain scenario 5",
+    "repo_relative_path": "uncertain_gen_5/repo",
+    "failing_test": "tests/test_process.py::test_run",
+    "split": "test"
+  },
+  {
+    "scenario_id": "markupsafe_real_world_a009444",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from markupsafe commit a009444: Fix the return type of escape to Markup",
+    "repo_relative_path": "markupsafe_real_world_a009444/repo",
+    "failing_test": "tests.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "urllib3_real_world_c420e26",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from urllib3 commit c420e26: Fix test failures with pytest >= 9.1 (#5094)",
+    "repo_relative_path": "urllib3_real_world_c420e26/repo",
+    "failing_test": "test/test_util.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "urllib3_real_world_2bdcc44",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from urllib3 commit 2bdcc44: Merge commit from fork",
+    "repo_relative_path": "urllib3_real_world_2bdcc44/repo",
+    "failing_test": "test/test_response.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "urllib3_real_world_fc76bcb",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from urllib3 commit fc76bcb: Fix readinto type hint to accept memoryview for BufferedReader compatibility (#3769)",
+    "repo_relative_path": "urllib3_real_world_fc76bcb/repo",
+    "failing_test": "test/test_response.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "urllib3_real_world_c19571d",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from urllib3 commit c19571d: Merge commit from fork",
+    "repo_relative_path": "urllib3_real_world_c19571d/repo",
+    "failing_test": "test/test_response.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "flask_real_world_df201ed",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from flask commit df201ed: fix js example test",
+    "repo_relative_path": "flask_real_world_df201ed/repo",
+    "failing_test": "examples/javascript/tests/test_js_example.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "marshmallow_real_world_256f0aa",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from marshmallow commit 256f0aa: Add pre/post_load parameters to Field (#2799)",
+    "repo_relative_path": "marshmallow_real_world_256f0aa/repo",
+    "failing_test": "tests/test_fields.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "marshmallow_real_world_3bc191a",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from marshmallow commit 3bc191a: Fix Field.error_messages type to allow dict and list values (#2907)",
+    "repo_relative_path": "marshmallow_real_world_3bc191a/repo",
+    "failing_test": "tests/test_deserialization.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "marshmallow_real_world_72ac4a0",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from marshmallow commit 72ac4a0: Reject booleans in from_timestamp_ms, consistent with from_timestamp (#2904)",
+    "repo_relative_path": "marshmallow_real_world_72ac4a0/repo",
+    "failing_test": "tests/test_deserialization.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "marshmallow_real_world_024b5d0",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from marshmallow commit 024b5d0: Fix Enum field by-name lookup to only return actual members (#2902)",
+    "repo_relative_path": "marshmallow_real_world_024b5d0/repo",
+    "failing_test": "tests/test_deserialization.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "marshmallow_real_world_252090c",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from marshmallow commit 252090c: Fix nested partial to use attr_name instead of data_key for prefix (#2903)",
+    "repo_relative_path": "marshmallow_real_world_252090c/repo",
+    "failing_test": "tests/test_deserialization.py",
+    "split": "real_world"
+  },
+  {
+    "scenario_id": "tqdm_real_world_238501f",
+    "category": "REGRESSION",
+    "description": "Real world failure extracted from tqdm commit 238501f: docs: fix redundant word typo in tests_synchronisation.py",
+    "repo_relative_path": "tqdm_real_world_238501f/repo",
+    "failing_test": "tests/tests_synchronisation.py",
+    "split": "real_world"
+  }
+]

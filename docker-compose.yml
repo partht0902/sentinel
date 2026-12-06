@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    # Local development defaults only — override via environment variables outside local dev.
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-sentinel}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sentinel}
+      POSTGRES_DB: ${POSTGRES_DB:-sentinel}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - sentinel_pgdata:/var/lib/postgresql/data
+
+volumes:
+  sentinel_pgdata:

@@ -1,0 +1,282 @@
+{
+  "results": [
+    {
+      "scenario_id": "flaky_sleep_race",
+      "ground_truth": "FLAKY",
+      "predicted": "FLAKY",
+      "confidence": 1.0,
+      "reasoning": "The flakiness probe results show mixed outcomes (4/5 passed, 1/5 failed) with no code changes, which indicates a flaky test.",
+      "evidence_cited": [
+        "Mixed rerun results with no code changes"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "flaky_random_threshold",
+      "ground_truth": "FLAKY",
+      "predicted": "FLAKY",
+      "confidence": 1.0,
+      "reasoning": "The flakiness probe results show mixed outcomes (3/5 passed, 2/5 failed) with no code changes, which indicates a flaky test.",
+      "evidence_cited": [
+        "mixed rerun results with no code changes"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "flaky_timing_timeout",
+      "ground_truth": "FLAKY",
+      "predicted": "FLAKY",
+      "confidence": 1.0,
+      "reasoning": "The flakiness probe results show mixed outcomes (3/5 passed, 2/5 failed) with no code changes, which indicates a flaky test.",
+      "evidence_cited": [
+        "Mixed rerun results with no code changes"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "flaky_unordered_iteration",
+      "ground_truth": "FLAKY",
+      "predicted": "FLAKY",
+      "confidence": 1.0,
+      "reasoning": "The flakiness probe results show mixed outcomes (1 pass, 4 fails) with no code changes, which indicates a flaky test.",
+      "evidence_cited": [
+        "Mixed rerun results with no code changes"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "regression_offbyone",
+      "ground_truth": "REGRESSION",
+      "predicted": "REGRESSION",
+      "confidence": 1.0,
+      "reasoning": "The current diff intentionally changes the behavior of sum_first_n, and the test failure is a direct result of this change. The diff is not ambiguous, and the change is not likely to be an accidental bug.",
+      "evidence_cited": [
+        "The current diff changes the loop bound in sum_first_n from range(n) to range(n + 1)",
+        "The test failure is due to the assertion sum_first_n([1, 2, 3, 4, 5], 3) == 6, which is no longer true with the new loop bound"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "regression_wrong_return",
+      "ground_truth": "REGRESSION",
+      "predicted": "REGRESSION",
+      "confidence": 1,
+      "reasoning": "The change in the rectangle_area function is the cause of the test failure, and since the test file has not been modified recently, it is likely that the change in the rectangle_area function is a regression.",
+      "evidence_cited": [
+        "The current diff shows a change in the rectangle_area function from width * height to width + height",
+        "The test file tests/test_geometry.py has not been modified recently",
+        "The stack trace points to the test_rectangle_area function which is testing the rectangle_area function"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "regression_exception_added",
+      "ground_truth": "REGRESSION",
+      "predicted": "STALE_TEST",
+      "confidence": 1.0,
+      "reasoning": "The test is asserting that safe_divide(-10, 2) should return -5, but the current diff has changed the behavior of the safe_divide function to raise a ValueError when the numerator is negative. This indicates that the test is stale and needs to be updated to reflect the new behavior.",
+      "evidence_cited": [
+        "The current diff shows an intentional change to the safe_divide function to raise a ValueError when the numerator is negative.",
+        "The test test_safe_divide_negative_numerator is asserting old behavior which the current diff intentionally changed."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": false,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "regression_sign_flip",
+      "ground_truth": "REGRESSION",
+      "predicted": "STALE_TEST",
+      "confidence": 1.0,
+      "reasoning": "The test failure is due to the test file asserting the old behavior of the is_above_threshold function, which was intentionally changed in the current diff. The diff change is a clear indication that the behavior of the function was updated, and the test needs to be updated to reflect this change.",
+      "evidence_cited": [
+        "The current diff shows a change in the threshold.py file, where the comparison operator was changed from '>' to '<'.",
+        "The test file tests/test_threshold.py is asserting the old behavior of the is_above_threshold function."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": false,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "stale_test_renamed_field",
+      "ground_truth": "STALE_TEST",
+      "predicted": "STALE_TEST",
+      "confidence": 1.0,
+      "reasoning": "The test is failing because it is asserting the old behavior with 'username' key, but the current diff has renamed it to 'user_name'. This indicates that the test is stale and needs to be updated to match the new behavior.",
+      "evidence_cited": [
+        "The current diff shows a rename of 'username' to 'user_name' in the user_profile.py file",
+        "The test file tests/test_user_profile.py is asserting the old behavior with 'username' key"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "stale_test_changed_default",
+      "ground_truth": "STALE_TEST",
+      "predicted": "STALE_TEST",
+      "confidence": 1.0,
+      "reasoning": "The test file is asserting old behavior which the current diff intentionally changed. The diff change is clearly an intentional behavior update, as indicated by the comment in the diff. Therefore, the test is stale and needs to be updated to reflect the new behavior.",
+      "evidence_cited": [
+        "The current diff shows a change in the default currency from USD to EUR in the currency_formatter.py file.",
+        "The test file tests/test_currency_formatter.py still asserts the old behavior with USD as the default currency."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "stale_test_new_validation",
+      "ground_truth": "STALE_TEST",
+      "predicted": "STALE_TEST",
+      "confidence": 1,
+      "reasoning": "The test is failing because it is asserting old behavior that has been intentionally changed by the current diff. The diff shows that the set_volume function now raises a ValueError for out-of-range values, which is a change from the previous behavior of silently clamping the values. The test test_set_volume_clamps_high_value is asserting that the set_volume function clamps high values, which is no longer the case. Therefore, the test is stale and needs to be updated to reflect the new behavior.",
+      "evidence_cited": [
+        "The current diff shows that the set_volume function now raises a ValueError for out-of-range values, which is a change from the previous behavior of silently clamping the values.",
+        "The test test_set_volume_clamps_high_value is asserting that the set_volume function clamps high values, which is no longer the case."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "stale_test_rounding_change",
+      "ground_truth": "STALE_TEST",
+      "predicted": "STALE_TEST",
+      "confidence": 1.0,
+      "reasoning": "The test failure is due to the test file asserting old behavior which the current diff intentionally changed. The diff clearly shows that the rounding precision was reduced to 1 decimal place, but the test still expects 2 decimal places.",
+      "evidence_cited": [
+        "The current diff shows that the compute_average function now rounds to 1 decimal place instead of 2.",
+        "The test file tests/test_stats.py still expects the result to be rounded to 2 decimal places."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "environment_missing_package",
+      "ground_truth": "ENVIRONMENT",
+      "predicted": "ENVIRONMENT",
+      "confidence": 1.0,
+      "reasoning": "The failure is caused by a missing package, which is outside the application's own logic. The current diff does not touch code related to the failure, and the test file has not been modified recently. This suggests that the issue is with the environment, rather than the code itself.",
+      "evidence_cited": [
+        "The stack trace shows a ModuleNotFoundError for a third-party package not installed in the sandbox.",
+        "The current diff does not touch code related to the failure."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "environment_missing_env_var",
+      "ground_truth": "ENVIRONMENT",
+      "predicted": "ENVIRONMENT",
+      "confidence": 1.0,
+      "reasoning": "The failure is caused by a missing environment variable, which is outside the application's own logic. The current diff does not touch code related to the failure, so it is classified as an ENVIRONMENT issue.",
+      "evidence_cited": [
+        "The stack trace shows a KeyError for 'SENTINEL_REQUIRED_API_URL'",
+        "The current diff does not touch code related to the failure"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "environment_missing_file",
+      "ground_truth": "ENVIRONMENT",
+      "predicted": "ENVIRONMENT",
+      "confidence": 1.0,
+      "reasoning": "The failure is caused by a missing file that the code expects to exist, and the current diff does not touch code related to this failure. This suggests that the issue is with the environment, rather than the code itself.",
+      "evidence_cited": [
+        "The stack trace shows a FileNotFoundError for a file that the code expects to exist.",
+        "The current diff does not touch code related to the failure."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": true,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "uncertain_ambiguous_refactor",
+      "ground_truth": "UNCERTAIN",
+      "predicted": "REGRESSION",
+      "confidence": 1,
+      "reasoning": "The failure is due to a change in the scoring logic, which is a regression. The current diff shows that the normalize_score function now returns a value capped at 99, which is the cause of the failure. This change is not an intentional behavior update, as the test is still expecting the old behavior.",
+      "evidence_cited": [
+        "The current diff shows a change in the scoring.py file, which is the source file under test.",
+        "The test file tests/test_scoring.py is unchanged and has historically passed.",
+        "The stack trace points to a failure in the normalize_score function, which was modified in the current diff."
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": false,
+      "pipeline_error": null
+    },
+    {
+      "scenario_id": "uncertain_unrelated_context",
+      "ground_truth": "UNCERTAIN",
+      "predicted": "STALE_TEST",
+      "confidence": 1.0,
+      "reasoning": "The test failure is due to the test asserting an old behavior that has been intentionally changed by the current diff. The diff change to the TAX_RATE constant is the cause of the failure, and it is clear that this change was intentional.",
+      "evidence_cited": [
+        "The current diff shows a change in the TAX_RATE constant from 0.08 to 0.075 in constants.py",
+        "The test file tests/test_pricing.py has an assertion that total_price(100) equals 108.0, which is based on the old TAX_RATE of 0.08",
+        "The failure message indicates that the actual total price is 107.5, which is consistent with the new TAX_RATE of 0.075"
+      ],
+      "actual_model_used": "meta-llama/llama-3.3-70b-instruct",
+      "correct": false,
+      "pipeline_error": null
+    }
+  ],
+  "confusion_matrix": {
+    "FLAKY": {
+      "FLAKY": 4,
+      "REGRESSION": 0,
+      "STALE_TEST": 0,
+      "ENVIRONMENT": 0,
+      "UNCERTAIN": 0
+    },
+    "REGRESSION": {
+      "FLAKY": 0,
+      "REGRESSION": 2,
+      "STALE_TEST": 2,
+      "ENVIRONMENT": 0,
+      "UNCERTAIN": 0
+    },
+    "STALE_TEST": {
+      "FLAKY": 0,
+      "REGRESSION": 0,
+      "STALE_TEST": 4,
+      "ENVIRONMENT": 0,
+      "UNCERTAIN": 0
+    },
+    "ENVIRONMENT": {
+      "FLAKY": 0,
+      "REGRESSION": 0,
+      "STALE_TEST": 0,
+      "ENVIRONMENT": 3,
+      "UNCERTAIN": 0
+    },
+    "UNCERTAIN": {
+      "FLAKY": 0,
+      "REGRESSION": 1,
+      "STALE_TEST": 1,
+      "ENVIRONMENT": 0,
+      "UNCERTAIN": 0
+    }
+  },
+  "accuracy": 0.7647058823529411,
+  "correct_count": 13,
+  "total_scored": 17,
+  "pipeline_error_count": 0
+}
